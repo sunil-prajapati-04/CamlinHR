@@ -15,7 +15,7 @@ export const sendRegEmail = async(toEmail,username)=>{
         const mailOptions = {
             from:`CamlinHR ${process.env.EMAIL_USER}`,
             to:toEmail,
-            Subject:"Registration",
+            subject:"Registration",
             html:`<h1>Hello ${username},</h1><p><h2>Welcome to CamlinHR</h2></p>`
         }
 
